@@ -1,0 +1,248 @@
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: #333;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f7f9;
+}
+
+main {
+  padding: 2rem;
+}
+
+.page-container {
+  max-width: 900px; /* Slightly wider for better content display */
+  margin: 40px auto;
+  padding: 30px; /* More padding */
+  background: #ffffff;
+  border-radius: 12px; /* More rounded corners */
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1); /* Stronger shadow */
+  text-align: center;
+}
+
+.page-title {
+  font-size: 2.8em;
+  color: #2c3e50;
+  margin-bottom: 0.8em;
+  font-weight: 700;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 10px;
+  display: inline-block;
+}
+
+.section-content {
+  text-align: left;
+  margin-top: 25px;
+  font-size: 1.1em;
+  line-height: 1.8;
+}
+
+.section-description {
+  text-align: center;
+  font-style: italic;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.skills-section {
+  background-color: #fdfdfd;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.section-subtitle {
+  font-size: 1.8em;
+  color: #34495e;
+  margin-bottom: 15px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.skills-list, .contact-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.skills-list li, .contact-list li {
+  background-color: #ecf0f1;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-weight: 500;
+  color: #2c3e50;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.skills-list li:hover, .contact-list li:hover {
+  transform: translateY(-3px);
+  background-color: #dbe4e6;
+}
+
+.contact-list li a {
+  color: #3498db;
+  text-decoration: none;
+}
+
+.contact-list li a:hover {
+  text-decoration: underline;
+}
+
+.button-group {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Navbar styles (from previous code, ensures consistency) */
+.navbar {
+  background-color: #2c3e50;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.navList {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  justify-content: center;
+}
+
+.navItem {
+  margin: 0 1rem;
+}
+
+.navLink {
+  color: #ecf0f1;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 0.5rem 0;
+  transition: color 0.3s ease;
+  cursor: pointer;
+}
+
+.navLink:hover {
+  color: #3498db;
+}
+
+/* Error pages styles */
+.error-page-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  text-align: center;
+  background-color: #fcebeb;
+  color: #c0392b;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  max-width: 600px;
+  margin: 50px auto;
+}
+
+.error-page-container h1 {
+  font-size: 3em;
+  margin-bottom: 0.5em;
+}
+
+.nav-button {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 25px;
+  background-color: #2c3e50;
+  color: #fff;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+  cursor: pointer;
+  border: none; /* Ensure buttons look consistent */
+}
+
+.nav-button:hover {
+  background-color: #34495e;
+}
+
+/* For the Try again button on error pages */
+.error-page-container button.nav-button {
+  background-color: #e74c3c;
+}
+
+.error-page-container button.nav-button:hover {
+  background-color: #c0392b;
+}
+
+/* Unique styles for the About page content */
+.about-section {
+  text-align: left;
+  margin-top: 25px;
+  font-size: 1.1em;
+  line-height: 1.8;
+}
+
+.introduction {
+  text-align: center;
+  font-size: 1.2em;
+  font-style: italic;
+  margin-bottom: 40px;
+}
+
+.about-card {
+  background-color: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: 12px;
+  padding: 30px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.card-title {
+  font-size: 2em;
+  color: #34495e;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 10px;
+  display: inline-block;
+  font-weight: 600;
+}
+
+.project-list {
+  list-style-type: '• '; /* Custom bullet point style */
+  padding-left: 20px;
+  margin: 0;
+}
+
+.project-list li {
+  margin-bottom: 10px;
+}
+
+.closing-statement {
+  text-align: center;
+  font-size: 1.2em;
+  font-weight: 500;
+  margin-top: 40px;
+  color: #4a4a4a;
+}
+.error-button {
+  background-color: #e74c3c;
+}
+
+.error-button:hover {
+  background-color: #c0392b;
+}
